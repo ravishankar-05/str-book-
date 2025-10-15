@@ -1,0 +1,168 @@
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.semester-section {
+  margin-bottom: 20px;
+}
+
+
+button[type="submit"] {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.semester-section h3 {
+  margin-bottom: 10px;
+}
+
+.semester-section input {
+  margin-bottom: 10px;
+}
+
+
+
+
+
+.add-mooc-form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.add-mooc-form input[type="text"],
+.add-mooc-form select,
+.add-mooc-form input[type="date"] {
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.add-mooc-form button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.add-mooc-form button:hover {
+  background-color: #0056b3;
+}
+
+.add-mooc-form label {
+  display: inline-block;
+  width: 30%;
+}
+
+.add-mooc-form input[type="text"],
+.add-mooc-form select,
+.add-mooc-form input[type="date"] {
+  display: inline-block;
+  width: 60%;
+
+  margin-left: 10px;
+
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+.form-actions {
+  margin-top: 10px;
+
+}
+
+
+
+.mooc-certificates-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.mooc-certificates-table th,
+.mooc-certificates-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.mooc-certificates-table th {
+  background-color: #f2f2f2;
+}
+
+.mooc-certificates-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.mooc-certificates-table tbody tr:hover {
+  background-color: #ddd;
+}
+
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  border-radius: 8px; 
+  overflow: hidden; 
+}
+
+.students-table th,
+.students-table td {
+  border: 1px solid #e0e0e0; 
+  padding: 12px 15px; 
+  text-align: left;
+  vertical-align: middle; 
+}
+
+.students-table th {
+  background-color: #f8f9fa; 
+  color: #333; 
+  font-weight: 600; 
+}
+
+.students-table tbody tr:nth-child(even) {
+  background-color: #f8f9fa; 
+}
+
+.students-table tbody tr:hover {
+  background-color: #e9ecef; 
+}
+
+.students-table td button {
+  padding: 6px 12px;
+  background-color: #007bff; 
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.2s ease; 
+}
+
+.students-table td button:hover {
+  background-color: #0056b3; 
+}
+
+.error-message {
+  color: #dc3545; 
+  margin-top: 10px;
+  font-weight: bold;
+}
